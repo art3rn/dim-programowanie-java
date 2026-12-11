@@ -1,0 +1,7 @@
+.idea/
+*.iml
+out/
+*.class
+JavaApi/lib/
+.DS_Store
+__pycache__/
